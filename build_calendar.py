@@ -44,6 +44,7 @@ def build():
         n = int(event["injections"])
         assert 0 <= n <= 2, f"More than two injections: {event['id']}"
         title = event["title"]
+        done = event.get("status") == "completed"
         desc = ("当日计划注射针数：" + str(n) + "。" + event["description"]
                 + "\n" + GENERAL)
         lines += [
@@ -51,12 +52,12 @@ def build():
             "DTSTAMP:" + stamp,
             "DTSTART;VALUE=DATE:" + d.strftime("%Y%m%d"),
             "DTEND;VALUE=DATE:" + (d + timedelta(days=1)).strftime("%Y%m%d"),
-            "SUMMARY:" + escape("【计划】" + title),
+            "SUMMARY:" + escape(("【已接种】" if done else "【计划】") + title),
             "DESCRIPTION:" + escape(desc),
             "CATEGORIES:" + escape(event.get("category", "疫苗接种")),
-            "STATUS:TENTATIVE", "TRANSP:TRANSPARENT", "SEQUENCE:1"
+            "STATUS:" + ("CONFIRMED" if done else "TENTATIVE"), "TRANSP:TRANSPARENT", "SEQUENCE:2"
         ]
-        for days in (7, 1):
+        for days in (() if done else (7, 1)):
             lines += ["BEGIN:VALARM", "ACTION:DISPLAY",
                       f"TRIGGER:-P{days}D",
                       "DESCRIPTION:" + escape("疫苗接种参考提醒：" + title),
