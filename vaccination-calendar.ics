@@ -4,26 +4,25 @@ PRODID:-//Hangzhou Baby Vaccine Calendar//Subscription//ZH
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:杭州宝宝疫苗接种计划
-X-WR-CALDESC:包含家长反馈的接种记录，非官方接种证；其
- 他均为建议日期，不代表已预约。
+X-WR-CALDESC:家长反馈的已接种记录，非官方接种证；其他
+ 为建议日期，非预约。
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
 UID:hz-vax-01@subscription.calendar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261229T061000Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:【计划】核对出生疫苗：乙肝①＋卡介苗
 DESCRIPTION:当日计划注射针数：2。出生时国家免费疫苗：
  乙肝重组疫苗与卡介苗。仅核对接种证，不代表已接种
- ；若漏种应尽快联系医院。\n此项为参考计划，不是已
- 预约；须以实际接种记录、说明书和当地门诊评估为准
- 。
+ ；若漏种应尽快联系医院。\n本项为计划而非预约；请
+ 依据接种证、在用说明书和门诊安排核对日期。
 CATEGORIES:儿童疫苗接种计划
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -39,18 +38,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hz-vax-02@subscription.calendar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261229T061000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:【计划】核对接种证及预约乙肝②
 DESCRIPTION:当日计划注射针数：0。查看出生时乙肝首针及
  卡介苗记录，向杭州接种门诊询问自费联合疫苗及库存
- 。\n此项为参考计划，不是已预约；须以实际接种记录
- 、说明书和当地门诊评估为准。
+ 。\n本项为计划而非预约；请依据接种证、在用说明书
+ 和门诊安排核对日期。
 CATEGORIES:儿童疫苗接种计划
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -64,18 +63,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hz-vax-03@subscription.calendar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261229T061000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:【计划】乙肝②（免费）
 DESCRIPTION:当日计划注射针数：1。满1月龄，与首剂至少
- 间隔28天；确认门诊开诊日。\n此项为参考计划，不是
- 已预约；须以实际接种记录、说明书和当地门诊评估为
- 准。
+ 间隔28天；确认门诊开诊日。\n本项为计划而非预约；
+ 请依据接种证、在用说明书和门诊安排核对日期。
 CATEGORIES:儿童疫苗接种计划
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -89,37 +87,37 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hz-vax-04@subscription.calendar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261229T061000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:【已接种】进口五价轮状①（默沙东）＋进口13价
- 肺炎①（品牌待核实）
-DESCRIPTION:当日计划注射针数：1。家长反馈2026年12月28日
- 实际完成进口默沙东五价轮状病毒疫苗（RotaTeq，口服
- ）第1剂，以及进口13价肺炎球菌结合疫苗第1剂（注射
- ，通常为辉瑞沛儿13，具体以接种证为准）。已接种事
- 实由家长提供，尚未核验接种证或疫苗批号。\n此项为
- 家长反馈的已接种记录，需核对接种证。
+SUMMARY:【已接种】进口五价轮状①（默沙东）＋辉瑞沛
+ 儿13①（已接种）
+DESCRIPTION:当日计划注射针数：1。家长确认2026年12月28日
+ 已接种进口默沙东五价轮状病毒疫苗（RotaTeq，口服）
+ 第1剂及进口辉瑞沛儿13（13价肺炎球菌结合疫苗，注射
+ ）第1剂。已接种情况由家长反馈，具体批号和接种时
+ 间以接种证为准。\n已接种情况由家长反馈，具体内容
+ 以接种证为准。
 CATEGORIES:接种记录（家长反馈）
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 END:VEVENT
 BEGIN:VEVENT
 UID:hz-vax-05@subscription.calendar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261229T061000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:【计划】五联①（自费）
 DESCRIPTION:当日计划注射针数：1。2027年1月13日满2月龄，
- 计划接种五联第1剂（含百白破、IPV及Hib）；13价肺炎第
- 1剂已于12月28日接种，此日勿重复注射。\n此项为参考
- 计划，不是已预约；须以实际接种记录、说明书和当地
- 门诊评估为准。
+ 计划接种五联第1剂（含百白破、IPV及Hib）；辉瑞沛儿13
+ 第1剂已于12月28日接种，此日勿重复注射。\n本项为计
+ 划而非预约；请依据接种证、在用说明书和门诊安排核
+ 对日期。
 CATEGORIES:儿童疫苗接种计划
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -133,19 +131,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hz-vax-06@subscription.calendar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261229T061000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:【计划】进口默沙东五价轮状②（口服）
 DESCRIPTION:当日计划注射针数：0。2026年12月28日进口默沙
  东五价轮状第1剂已接种；本剂计划2027年1月25日，恰好
  间隔4周。每剂间隔4～10周，第3剂不得晚于32周龄；核
- 对实际接种记录。\n此项为参考计划，不是已预约；须
- 以实际接种记录、说明书和当地门诊评估为准。
+ 对实际接种记录。\n本项为计划而非预约；请依据接种
+ 证、在用说明书和门诊安排核对日期。
 CATEGORIES:儿童疫苗接种计划
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -161,48 +159,48 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hz-vax-07@subscription.calendar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261229T061000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
-SUMMARY:【计划】五联②＋进口13价肺炎②（自费）
+SUMMARY:【计划】五联②＋辉瑞沛儿13②（自费）
 DESCRIPTION:当日计划注射针数：2。五联第2剂与第1剂（1月
- 13日计划）相距33天；进口13价肺炎第2剂距2026年12月28日
- 的首剂49天，符合辉瑞沛儿13说明书基础剂次推荐1～2个
- 月的间隔（不少于28天）。两针不同部位接种；肺炎品
- 牌以接种证为准。\n此项为参考计划，不是已预约；须
- 以实际接种记录、说明书和当地门诊评估为准。
+ 13日计划）相距33天；辉瑞沛儿13第2剂距2026年12月28日首
+ 剂49天，符合所选产品基础免疫剂次推荐的1～2个月间
+ 隔（至少28天）。两针不同部位接种，核对实际剂次记
+ 录。\n本项为计划而非预约；请依据接种证、在用说明
+ 书和门诊安排核对日期。
 CATEGORIES:儿童疫苗接种计划
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:接种计划提醒：五联②＋进口13价肺炎②（自
- 费）
+DESCRIPTION:接种计划提醒：五联②＋辉瑞沛儿13②（自费
+ ）
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:接种计划提醒：五联②＋进口13价肺炎②（自
- 费）
+DESCRIPTION:接种计划提醒：五联②＋辉瑞沛儿13②（自费
+ ）
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hz-vax-08@subscription.calendar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261229T061000Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
 SUMMARY:【计划】进口默沙东五价轮状③（口服）
 DESCRIPTION:当日计划注射针数：0。五价轮状全程第3剂，
  计划2027年2月22日，距离预计第2剂1月25日28天；若前次
- 未按时接种请重算，全部剂次应在32周龄前完成。\n此
- 项为参考计划，不是已预约；须以实际接种记录、说明
- 书和当地门诊评估为准。
+ 未按时接种请重算，全部剂次应在32周龄前完成。\n本
+ 项为计划而非预约；请依据接种证、在用说明书和门诊
+ 安排核对日期。
 CATEGORIES:儿童疫苗接种计划
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -218,18 +216,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hz-vax-09@subscription.calendar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261229T061000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:【计划】五联③（自费）
 DESCRIPTION:当日计划注射针数：1。五联第3剂，计划2027年3
- 月15日；13价肺炎第3剂单独安排在4月15日，今天不再重
- 复接种肺炎疫苗。\n此项为参考计划，不是已预约；须
- 以实际接种记录、说明书和当地门诊评估为准。
+ 月15日；辉瑞沛儿13第3剂单独安排在4月15日，本日不重
+ 复接种肺炎疫苗。\n本项为计划而非预约；请依据接种
+ 证、在用说明书和门诊安排核对日期。
 CATEGORIES:儿童疫苗接种计划
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -243,45 +241,44 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hz-vax-31@subscription.calendar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261229T061000Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
-SUMMARY:【计划】进口13价肺炎③（自费）
-DESCRIPTION:当日计划注射针数：1。进口13价肺炎球菌结合
- 疫苗基础免疫第3剂，距计划2027年2月15日的第2剂正好2
- 个月。品牌通常为辉瑞沛儿13，以接种证为准；核对说
- 明书和实际已接种记录。\n此项为参考计划，不是已预
- 约；须以实际接种记录、说明书和当地门诊评估为准。
+SUMMARY:【计划】辉瑞沛儿13③（自费）
+DESCRIPTION:当日计划注射针数：1。辉瑞沛儿13基础免疫第3
+ 剂，距计划2027年2月15日第2剂正好2个月。核对实际接种
+ 日期和疫苗说明书。\n本项为计划而非预约；请依据接
+ 种证、在用说明书和门诊安排核对日期。
 CATEGORIES:儿童疫苗接种计划
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:接种计划提醒：进口13价肺炎③（自费）
+DESCRIPTION:接种计划提醒：辉瑞沛儿13③（自费）
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:接种计划提醒：进口13价肺炎③（自费）
+DESCRIPTION:接种计划提醒：辉瑞沛儿13③（自费）
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hz-vax-10@subscription.calendar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261229T061000Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270518
 SUMMARY:【计划】乙肝③（免费）
 DESCRIPTION:当日计划注射针数：1。满6月龄后接种乙肝第3
  剂，核实前两剂实际接种日期及国家免疫程序规定的最
- 小间隔。13价肺炎第3剂已另安排在4月15日，本日不重复
- 接种。\n此项为参考计划，不是已预约；须以实际接种
- 记录、说明书和当地门诊评估为准。
+ 小间隔。辉瑞沛儿13第3剂已另安排在4月15日，本日不重
+ 复接种。\n本项为计划而非预约；请依据接种证、在用
+ 说明书和门诊安排核对日期。
 CATEGORIES:儿童疫苗接种计划
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -295,18 +292,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hz-vax-11@subscription.calendar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261229T061000Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:【计划】四价流脑结合①（自费）
 DESCRIPTION:当日计划注射针数：1。按6～23月龄适用的四价
  ACYW结合疫苗说明书选择；若门诊无适用产品，及时按
- 免费流脑程序接种。\n此项为参考计划，不是已预约；
- 须以实际接种记录、说明书和当地门诊评估为准。
+ 免费流脑程序接种。\n本项为计划而非预约；请依据接
+ 种证、在用说明书和门诊安排核对日期。
 CATEGORIES:儿童疫苗接种计划
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -320,18 +317,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hz-vax-12@subscription.calendar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261229T061000Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:【计划】EV71手足口灭活①（自费）
 DESCRIPTION:当日计划注射针数：1。满6月龄，预防EV71引起
- 的相关重症，不预防所有手足口病。\n此项为参考计划
- ，不是已预约；须以实际接种记录、说明书和当地门诊
- 评估为准。
+ 的相关重症，不预防所有手足口病。\n本项为计划而非
+ 预约；请依据接种证、在用说明书和门诊安排核对日期
+ 。
 CATEGORIES:儿童疫苗接种计划
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -345,18 +342,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hz-vax-13@subscription.calendar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261229T061000Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:【计划】四价流脑结合②（自费）
 DESCRIPTION:当日计划注射针数：1。与第1剂约间隔1个月，
  须以具体产品说明书为准；请核对能否替代A群流脑相
- 应剂次。\n此项为参考计划，不是已预约；须以实际接
- 种记录、说明书和当地门诊评估为准。
+ 应剂次。\n本项为计划而非预约；请依据接种证、在用
+ 说明书和门诊安排核对日期。
 CATEGORIES:儿童疫苗接种计划
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -370,17 +367,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hz-vax-14@subscription.calendar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261229T061000Z
 DTSTART;VALUE=DATE:20270705
 DTEND;VALUE=DATE:20270706
 SUMMARY:【计划】EV71手足口灭活②（自费）
 DESCRIPTION:当日计划注射针数：1。与上一剂通常间隔至少
- 1个月，核对产品说明书。\n此项为参考计划，不是已预
- 约；须以实际接种记录、说明书和当地门诊评估为准。
+ 1个月，核对产品说明书。\n本项为计划而非预约；请依
+ 据接种证、在用说明书和门诊安排核对日期。
 CATEGORIES:儿童疫苗接种计划
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -394,18 +391,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hz-vax-15@subscription.calendar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261229T061000Z
 DTSTART;VALUE=DATE:20270713
 DTEND;VALUE=DATE:20270714
 SUMMARY:【计划】麻腮风①＋乙脑减毒活①（免费）
 DESCRIPTION:当日计划注射针数：2。满8月龄。两种注射类
  减毒活疫苗可以同日不同部位接种；若不同日通常至少
- 间隔28天。\n此项为参考计划，不是已预约；须以实际
- 接种记录、说明书和当地门诊评估为准。
+ 间隔28天。\n本项为计划而非预约；请依据接种证、在
+ 用说明书和门诊安排核对日期。
 CATEGORIES:儿童疫苗接种计划
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -421,18 +418,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hz-vax-16@subscription.calendar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261229T061000Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270925
 SUMMARY:【计划】流感灭活①（当季、自费）
 DESCRIPTION:当日计划注射针数：1。满6月龄后按当季供应
  接种；首次接种儿童通常需要2剂，间隔至少4周。此日
- 为建议预约日。\n此项为参考计划，不是已预约；须以
- 实际接种记录、说明书和当地门诊评估为准。
+ 为建议预约日。\n本项为计划而非预约；请依据接种证
+ 、在用说明书和门诊安排核对日期。
 CATEGORIES:儿童疫苗接种计划
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -446,18 +443,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hz-vax-17@subscription.calendar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261229T061000Z
 DTSTART;VALUE=DATE:20271022
 DTEND;VALUE=DATE:20271023
 SUMMARY:【计划】流感灭活②（视接种史）
 DESCRIPTION:当日计划注射针数：1。若本流感季需要2剂，
  则与第1剂至少间隔4周；如无需第二剂可忽略此条。\n
- 此项为参考计划，不是已预约；须以实际接种记录、说
- 明书和当地门诊评估为准。
+ 本项为计划而非预约；请依据接种证、在用说明书和门
+ 诊安排核对日期。
 CATEGORIES:儿童疫苗接种计划
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -471,46 +468,46 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hz-vax-18@subscription.calendar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261229T061000Z
 DTSTART;VALUE=DATE:20271115
 DTEND;VALUE=DATE:20271116
-SUMMARY:【计划】进口13价肺炎加强④＋水痘①（自费）
-DESCRIPTION:当日计划注射针数：2。12月龄后安排进口13价
- 肺炎结合疫苗加强第4剂与水痘第1剂；距计划中4月15日
- 肺炎基础第3剂已超过6个月。确认在用产品具体说明书
- 及杭州门诊接种安排。\n此项为参考计划，不是已预约
- ；须以实际接种记录、说明书和当地门诊评估为准。
+SUMMARY:【计划】辉瑞沛儿13加强④＋水痘①（自费）
+DESCRIPTION:当日计划注射针数：2。满12月龄后安排辉瑞沛
+ 儿13加强第4剂与水痘第1剂；距计划4月15日肺炎基础第3
+ 剂已超过6个月，核对实际接种记录及杭州门诊安排。\n
+ 本项为计划而非预约；请依据接种证、在用说明书和门
+ 诊安排核对日期。
 CATEGORIES:儿童疫苗接种计划
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:接种计划提醒：进口13价肺炎加强④＋水痘①
- （自费）
+DESCRIPTION:接种计划提醒：辉瑞沛儿13加强④＋水痘①（
+ 自费）
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:接种计划提醒：进口13价肺炎加强④＋水痘①
- （自费）
+DESCRIPTION:接种计划提醒：辉瑞沛儿13加强④＋水痘①（
+ 自费）
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hz-vax-19@subscription.calendar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261229T061000Z
 DTSTART;VALUE=DATE:20280515
 DTEND;VALUE=DATE:20280516
 SUMMARY:【计划】五联加强④＋麻腮风②
 DESCRIPTION:当日计划注射针数：2。满18月龄。五联自费、
  麻腮风免费；核对五联完成4剂及6岁仍须百白破加强。\
- n此项为参考计划，不是已预约；须以实际接种记录、
- 说明书和当地门诊评估为准。
+ n本项为计划而非预约；请依据接种证、在用说明书和
+ 门诊安排核对日期。
 CATEGORIES:儿童疫苗接种计划
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -524,18 +521,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hz-vax-20@subscription.calendar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261229T061000Z
 DTSTART;VALUE=DATE:20280613
 DTEND;VALUE=DATE:20280614
 SUMMARY:【计划】甲肝减毒活①（免费）
 DESCRIPTION:当日计划注射针数：1。健康幼儿可选1剂减毒
  活甲肝；距计划麻腮风②超过28天。若选灭活甲肝应改
- 为2剂程序。\n此项为参考计划，不是已预约；须以实际
- 接种记录、说明书和当地门诊评估为准。
+ 为2剂程序。\n本项为计划而非预约；请依据接种证、在
+ 用说明书和门诊安排核对日期。
 CATEGORIES:儿童疫苗接种计划
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -549,18 +546,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hz-vax-21@subscription.calendar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261229T061000Z
 DTSTART;VALUE=DATE:20280925
 DTEND;VALUE=DATE:20280926
 SUMMARY:【计划】流感疫苗（2028–29季）
 DESCRIPTION:当日计划注射针数：1。每季参考当年最新指导
  与供应安排。接种剂次按既往流感疫苗接种史确定。\n
- 此项为参考计划，不是已预约；须以实际接种记录、说
- 明书和当地门诊评估为准。
+ 本项为计划而非预约；请依据接种证、在用说明书和门
+ 诊安排核对日期。
 CATEGORIES:儿童疫苗接种计划
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -574,18 +571,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hz-vax-22@subscription.calendar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261229T061000Z
 DTSTART;VALUE=DATE:20281113
 DTEND;VALUE=DATE:20281114
 SUMMARY:【计划】乙脑减毒活②（免费）
 DESCRIPTION:当日计划注射针数：1。满2周岁，完成两剂乙
  脑减毒活疫苗程序；若此前改用灭活程序请门诊重新安
- 排。\n此项为参考计划，不是已预约；须以实际接种记
- 录、说明书和当地门诊评估为准。
+ 排。\n本项为计划而非预约；请依据接种证、在用说明
+ 书和门诊安排核对日期。
 CATEGORIES:儿童疫苗接种计划
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -599,17 +596,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hz-vax-23@subscription.calendar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261229T061000Z
 DTSTART;VALUE=DATE:20290925
 DTEND;VALUE=DATE:20290926
 SUMMARY:【计划】流感疫苗（2029–30季）
 DESCRIPTION:当日计划注射针数：1。按当季流感疫苗接种指
- 南及产品年龄范围安排。\n此项为参考计划，不是已预
- 约；须以实际接种记录、说明书和当地门诊评估为准。
+ 南及产品年龄范围安排。\n本项为计划而非预约；请依
+ 据接种证、在用说明书和门诊安排核对日期。
 CATEGORIES:儿童疫苗接种计划
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -623,18 +620,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hz-vax-24@subscription.calendar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261229T061000Z
 DTSTART;VALUE=DATE:20291113
 DTEND;VALUE=DATE:20291114
 SUMMARY:【计划】3岁流脑加强（方案核对）
 DESCRIPTION:当日计划注射针数：1。国家免费A+C流脑多糖剂
  次，可询问合规结合疫苗替代；婴儿期已接种四价结合
- 不代表自动免除。\n此项为参考计划，不是已预约；须
- 以实际接种记录、说明书和当地门诊评估为准。
+ 不代表自动免除。\n本项为计划而非预约；请依据接种
+ 证、在用说明书和门诊安排核对日期。
 CATEGORIES:儿童疫苗接种计划
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -648,18 +645,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hz-vax-25@subscription.calendar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261229T061000Z
 DTSTART;VALUE=DATE:20291120
 DTEND;VALUE=DATE:20291121
 SUMMARY:【计划】水痘减毒活②（自费）
 DESCRIPTION:当日计划注射针数：1。年满3岁后安排第二剂
- ，核对第1剂实际日期及杭州门诊程序。\n此项为参考计
- 划，不是已预约；须以实际接种记录、说明书和当地门
- 诊评估为准。
+ ，核对第1剂实际日期及杭州门诊程序。\n本项为计划而
+ 非预约；请依据接种证、在用说明书和门诊安排核对日
+ 期。
 CATEGORIES:儿童疫苗接种计划
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -673,17 +670,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hz-vax-26@subscription.calendar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261229T061000Z
 DTSTART;VALUE=DATE:20300925
 DTEND;VALUE=DATE:20300926
 SUMMARY:【计划】流感疫苗（2030–31季）
 DESCRIPTION:当日计划注射针数：1。按当季流感疫苗接种指
- 南及产品年龄范围安排。\n此项为参考计划，不是已预
- 约；须以实际接种记录、说明书和当地门诊评估为准。
+ 南及产品年龄范围安排。\n本项为计划而非预约；请依
+ 据接种证、在用说明书和门诊安排核对日期。
 CATEGORIES:儿童疫苗接种计划
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -697,18 +694,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hz-vax-27@subscription.calendar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261229T061000Z
 DTSTART;VALUE=DATE:20301113
 DTEND;VALUE=DATE:20301114
 SUMMARY:【计划】4岁核对脊灰完成记录
 DESCRIPTION:当日计划注射针数：0。如已完成4剂符合规定
  的IPV，通常无需再口服脊灰疫苗；请门诊核实接种证。
- \n此项为参考计划，不是已预约；须以实际接种记录、
- 说明书和当地门诊评估为准。
+ \n本项为计划而非预约；请依据接种证、在用说明书和
+ 门诊安排核对日期。
 CATEGORIES:儿童疫苗接种计划
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -722,17 +719,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hz-vax-28@subscription.calendar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261229T061000Z
 DTSTART;VALUE=DATE:20310925
 DTEND;VALUE=DATE:20310926
 SUMMARY:【计划】流感疫苗（2031–32季）
 DESCRIPTION:当日计划注射针数：1。按当季流感疫苗接种指
- 南及产品年龄范围安排。\n此项为参考计划，不是已预
- 约；须以实际接种记录、说明书和当地门诊评估为准。
+ 南及产品年龄范围安排。\n本项为计划而非预约；请依
+ 据接种证、在用说明书和门诊安排核对日期。
 CATEGORIES:儿童疫苗接种计划
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -746,17 +743,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hz-vax-29@subscription.calendar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261229T061000Z
 DTSTART;VALUE=DATE:20320927
 DTEND;VALUE=DATE:20320928
 SUMMARY:【计划】流感疫苗（2032–33季）
 DESCRIPTION:当日计划注射针数：1。按当季流感疫苗接种指
- 南及产品年龄范围安排。\n此项为参考计划，不是已预
- 约；须以实际接种记录、说明书和当地门诊评估为准。
+ 南及产品年龄范围安排。\n本项为计划而非预约；请依
+ 据接种证、在用说明书和门诊安排核对日期。
 CATEGORIES:儿童疫苗接种计划
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
@@ -770,18 +767,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hz-vax-30@subscription.calendar
-DTSTAMP:20261229T060000Z
+DTSTAMP:20261229T061000Z
 DTSTART;VALUE=DATE:20321115
 DTEND;VALUE=DATE:20321116
 SUMMARY:【计划】6岁百白破⑤＋流脑剂次核对
 DESCRIPTION:当日计划注射针数：2。6岁后国家程序百白破
  第5剂；流脑按届时国家程序及已接种的结合疫苗核对
- ；周末顺延参考日期。\n此项为参考计划，不是已预约
- ；须以实际接种记录、说明书和当地门诊评估为准。
+ ；周末顺延参考日期。\n本项为计划而非预约；请依据
+ 接种证、在用说明书和门诊安排核对日期。
 CATEGORIES:儿童疫苗接种计划
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
